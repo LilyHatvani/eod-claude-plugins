@@ -1,0 +1,10 @@
+{
+  "name": "eod-staff-focused",
+  "version": "0.2.0",
+  "description": "Optional: the eleven focused staff connections (moderation, billing, publications, ops, content, users, docs, crisis, library, settings, system), each with a narrower tool list and its own sign-in. Most people don't need them in Claude Code.",
+  "author": {
+    "name": "Echo of Dreams",
+    "url": "https://echoofdreams.eu"
+  },
+  "homepage": "https://github.com/LilyHatvani/eod-claude-plugins"
+}

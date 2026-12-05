@@ -7,62 +7,6 @@
         "clientId": "claude-code-user",
         "callbackPort": 29353
       }
-    },
-    "eod-user-beta-writing": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/writing",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-projects": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/projects",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-stories": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/stories",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-media": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/media",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-notebook": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/notebook",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-blog": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/blog",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
-    },
-    "eod-user-beta-pages": {
-      "type": "http",
-      "url": "https://beta-auth.echoofdreams.eu/mcp/user/pages",
-      "oauth": {
-        "clientId": "claude-code-user",
-        "callbackPort": 29353
-      }
     }
   }
 }
