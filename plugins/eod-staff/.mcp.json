@@ -7,6 +7,94 @@
         "clientId": "claude-code",
         "callbackPort": 29352
       }
+    },
+    "eod-admin-beta-moderation": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/moderation",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-billing": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/billing",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-publications": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/publications",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-ops": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/ops",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-content": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/content",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-users": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/users",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-docs": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/docs",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-crisis": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/crisis",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-library": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/library",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-settings": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/settings",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
+    },
+    "eod-admin-beta-system": {
+      "type": "http",
+      "url": "https://beta-admin.echoofdreams.eu/mcp/admin/system",
+      "oauth": {
+        "clientId": "claude-code",
+        "callbackPort": 29352
+      }
     }
   }
 }

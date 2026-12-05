@@ -1,30 +1,17 @@
 {
   "name": "echo-of-dreams",
-  "owner": {
-    "name": "Echo of Dreams",
-    "url": "https://echoofdreams.eu"
-  },
+  "owner": { "name": "Echo of Dreams", "url": "https://echoofdreams.eu" },
   "description": "Echo of Dreams' MCP connections for Claude Code, in one install.",
   "plugins": [
     {
       "name": "eod-user",
       "source": "./plugins/eod-user",
-      "description": "Your Echo of Dreams account over MCP: one connection with every tool. One sign-in."
+      "description": "Your Echo of Dreams account over MCP: everything, plus the writing, projects, stories, media, notebook, blog and pages connections."
     },
     {
       "name": "eod-staff",
       "source": "./plugins/eod-staff",
-      "description": "Echo of Dreams staff tools over MCP: one connection that reaches every staff tool (load_pack brings in the rest). One sign-in; every call re-checks your admin rights."
-    },
-    {
-      "name": "eod-user-focused",
-      "source": "./plugins/eod-user-focused",
-      "description": "Optional: the seven focused user connections (writing, projects, stories, media, notebook, blog, pages), each with a narrower tool list and its own sign-in. Most people don't need them in Claude Code."
-    },
-    {
-      "name": "eod-staff-focused",
-      "source": "./plugins/eod-staff-focused",
-      "description": "Optional: the eleven focused staff connections (moderation, billing, publications, ops, content, users, docs, crisis, library, settings, system), each with a narrower tool list and its own sign-in. Most people don't need them in Claude Code."
+      "description": "Echo of Dreams staff tools over MCP: everything, plus moderation, billing, publications, ops, content, users, docs, crisis, library, settings and system. Each call checks your admin rights."
     }
   ]
 }
