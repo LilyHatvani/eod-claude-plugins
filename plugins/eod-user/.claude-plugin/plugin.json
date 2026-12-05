@@ -1,0 +1,7 @@
+{
+  "name": "eod-user",
+  "version": "0.1.0",
+  "description": "Your Echo of Dreams account over MCP: the Everything connection and the seven focused ones (writing, projects, stories, media, notebook, blog, pages).",
+  "author": { "name": "Echo of Dreams", "url": "https://echoofdreams.eu" },
+  "homepage": "https://github.com/LilyHatvani/eod-claude-plugins"
+}

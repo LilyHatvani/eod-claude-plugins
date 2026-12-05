@@ -1,0 +1,17 @@
+{
+  "name": "echo-of-dreams",
+  "owner": { "name": "Echo of Dreams", "url": "https://echoofdreams.eu" },
+  "description": "Echo of Dreams' MCP connections for Claude Code, in one install.",
+  "plugins": [
+    {
+      "name": "eod-user",
+      "source": "./plugins/eod-user",
+      "description": "Your Echo of Dreams account over MCP: everything, plus the writing, projects, stories, media, notebook, blog and pages connections."
+    },
+    {
+      "name": "eod-staff",
+      "source": "./plugins/eod-staff",
+      "description": "Echo of Dreams staff tools over MCP: everything, plus moderation, billing, publications, ops, content, users, docs, crisis, library, settings and system. Each call checks your admin rights."
+    }
+  ]
+}

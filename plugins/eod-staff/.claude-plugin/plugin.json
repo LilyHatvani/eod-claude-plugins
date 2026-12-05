@@ -1,0 +1,7 @@
+{
+  "name": "eod-staff",
+  "version": "0.1.0",
+  "description": "Echo of Dreams staff tools over MCP: the Everything connection and the eleven focused ones. Every call re-checks your admin rights.",
+  "author": { "name": "Echo of Dreams", "url": "https://echoofdreams.eu" },
+  "homepage": "https://github.com/LilyHatvani/eod-claude-plugins"
+}
